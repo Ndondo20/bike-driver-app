@@ -1,0 +1,70 @@
+<!-- ... existing code ...-->
+ 
+<section id="register">
+    <h2>Register as a Bike Driver</h2>
+    <form id="register-form">
+        <!-- ... existing fields ... -->
+         <label for="jobTypes">Job Types:</label>
+         <select id="jobTypes" name="jobTypes" multiple>
+            <option value="foodDelivery">Foood Delivery</option>
+            <option value="courier">Courier</option>
+            <option value="rideSharing">Ride Sharing</option>
+         </select><br><br>
+          <label for="name">Name:</label>
+                <input type="text" id="name" name="name"><br><br>
+                <label for="identityNumber">Identity Number:</label>
+                <input type="text" id="identityNumber" name="identityNumber"><br><br>
+                <label for="licenseNumber">License Number</label>
+                <input type="text" id="licenseNumber" name="licenseNumber"><br><br>
+                <label for="contactNumber">Contact Number</label>
+                <input type="text" id="contactNumber" name="contactNumber"><br><br>
+                <label for="location">Location:</label>
+         <input type="text" id="location" name="location"><br><br>
+         <label for="address">Address:</label>
+         <textarea id="address" name="address"></textarea><br><br>
+         <label for="yearsofExperience">Years of Experience:</label>
+         <input type="number" id="yearsofExperience" name="yearsofExperience"><br><br>
+          <label for="availability">Availability:</label>
+         <input type="checkbox" id="weekdays" name="availability" value="weekdays">
+         <label for="weekdays">Weekdays</label>
+         <input type="checkbox" id="weekends" name="availability" value="weekends">
+         <label for="weekends">Weekends</label><br><br>
+
+         <section id="training">
+            <h2>Training</h2>
+            <p>Our training program is designed to equip you with the skills and knowldge needed to succeed as a bike driver.</p>
+            <p><strong>Disclaimer:</strong>Please note that an admin fee of R100 is required to process your application. This fee is non-refundable and is used to cover the costs of processing your application.</p>
+            <p>If you have any questions or concerns about the admin fee, please dont hesitate to contact us.</p>
+            <ul>
+                <li>Email: <a href="mailto:support@BikeDriverApp.com">support@BikeDriverApp.com</a></li>
+                <li>Phone: 0732222222</li>
+                <li>Whatsapp: 0652222222</li>
+            </ul>
+            <label for="training">Do you need training?</label>
+         <select id="training" name="training">
+            <option value="yes">Yes</option>
+            <option value="no">No</option>
+         </section>
+         </select><br><br>
+         
+         <section id="payment">
+            <h1>Payment</h1>
+            <form id="payment-form">
+                <label for="adminFee">Admin Fee:</label>
+                <input type="number" id="adminFee" name="adminFee" value="100" readonly><br><br>
+                <label for="payment-method">Payment method:</label>
+                <select id="payment-method" name="payment-method">
+                    <option value="credit-card">Credit Card</option>
+                    <option value="paypal">Paypal</option>
+                    <option value="bank-transfer">Bank Transfer</option>
+                </select><br><br>
+                <button id="pay-btn">Pay</button>
+                <div id="payment-status"></div>
+            </form>
+            <br><br>
+         </section>
+         <button id="register-btn">Register</button>
+    </form>
+</section>
+
+<!-- ...existing code ... -->
